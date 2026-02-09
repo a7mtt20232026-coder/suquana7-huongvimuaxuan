@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Lời chúc ngẫu nhiên</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+.box {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 480px;
+}
+
+    h1 {
+      margin-bottom: 20px;
+    }
+#wish {
+  font-size: 34px;          /* chữ bự */
+  font-weight: 900;         /* đậm */
+  color: #1b5e20;           /* xanh lá đậm */
+  margin: 14px 0 10px;
+  line-height: 1.3;
+}
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #ff7a18;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff5e00;
+    }
+.banner {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+  </style>
+</head>
+<body>
+
+<div class="box">
+<img src="https://res.cloudinary.com/dtun2ntfq/image/upload/v1770556316/H%E1%BB%99i_Ch%E1%BB%A3_Xu%C3%A2n_2026_4_1_zxywov.png"
+     alt="Ảnh lớp 12A7"
+     class="banner">
+
+  <div id="wish">Bấm nút để nhận thêm lời chúc nha!</div>
+</div>
+
+<script>
+  const wishes = [
+   "A7 chúc bạn luôn vui vẻ và tràn đầy năng lượng 💖",
+
+"A7 chúc bạn học tập thật tốt và đạt kết quả cao📚",
+
+"A7 chúc bạn mỗi ngày đến trường là một ngày vui 😊",
+
+"A7 chúc bạn luôn tự tin và tỏa sáng theo cách riêng✨",
+
+"A7 chúc bạn gặp nhiều may mắn trong cuộc sống 🍀",
+
+"A7 chúc bạn luôn giữ nụ cười trên môi😄",
+
+"A7 chúc bạn thành công trên con đường mình chọn 🚀",
+
+"A7 chúc bạn có nhiều kỷ niệm đẹp thời học sinh🎒",
+
+"A7 chúc bạn mạnh mẽ vượt qua mọi thử thách 💪",
+
+"A7 chúc bạn một ngày mới đầy tích cực☀️",
+
+"A7 chúc bạn luôn bình an và hạnh phúc 🤍",
+
+"A7 chúc bạn đạt được mọi ước mơ của mình✨",
+
+"A7 chúc bạn học ít hiểu nhiều, thi đâu trúng đó 😆",
+
+"A7 chúc bạn luôn được yêu thương❤️",
+
+"A7 chúc bạn có thật nhiều niềm vui mỗi ngày 🎈",
+
+"A7 chúc bạn không ngừng cố gắng và tiến lên🔥",
+
+"A7 chúc bạn gặp toàn điều tốt đẹp 🌈",
+
+"A7 chúc bạn luôn lạc quan trong mọi hoàn cảnh🌻",
+
+"A7 chúc bạn vững vàng trước áp lực học tập 💼",
+
+"A7 chúc bạn luôn giữ nhiệt huyết tuổi trẻ🔥",
+
+"A7 chúc bạn thi cử thuận lợi và điểm số như ý 📝",
+
+"A7 chúc bạn mỗi ngày đều có lý do để mỉm cười😁",
+
+"A7 chúc bạn sức khỏe dồi dào🧡",
+
+"A7 chúc bạn học hành tiến bộ từng ngày 📈",
+
+"A7 chúc bạn luôn tin vào bản thân mình✨",
+
+"A7 chúc bạn có những người bạn thật tuyệt 🤝",
+
+"A7 chúc bạn mọi việc đều suôn sẻ🌊",
+
+"A7 chúc bạn luôn giữ tinh thần tích cực 🌞",
+
+"A7 chúc bạn sớm đạt được mục tiêu đề ra 🎯",
+
+"A7 chúc bạn có một tương lai thật rực rỡ🌟",
+
+"A7 chúc bạn luôn vui tươi và yêu đời 🌼",
+
+"A7 chúc bạn học giỏi hơn hôm qua📘",
+
+"A7 chúc bạn gặp nhiều điều bất ngờ dễ thương 🎁",
+
+"A7 chúc bạn luôn được thầy cô tin yêu👩‍🏫",
+
+"A7 chúc bạn đủ kiên trì để theo đuổi ước mơ✨",
+
+"A7 chúc bạn mỗi ngày một tốt hơn🌱",
+
+"A7 chúc bạn thành công trong mọi kỳ thi 🏆",
+
+"A7 chúc bạn luôn tràn đầy cảm hứng💡",
+
+"A7 chúc bạn có thật nhiều tiếng cười 😆",
+
+"A7 chúc bạn sống hết mình với tuổi trẻ💥",
+
+"A7 chúc bạn luôn gặp may mắn 🍀",
+
+"A7 chúc bạn học tập nhẹ nhàng mà hiệu quả 🎯",
+
+"A7 chúc bạn luôn giữ sự nhiệt tình🔥",
+
+"A7 chúc bạn có nhiều khoảnh khắc đáng nhớ 📸",
+
+"A7 chúc bạn thành công trong học tập và cuộc sống 🏅",
+
+"A7 chúc bạn luôn vững tin vào ngày mai🌅",
+
+"A7 chúc bạn có thêm động lực để cố gắng 💪",
+
+"A7 chúc bạn mọi nỗ lực đều được đền đáp 🎁",
+
+"A7 chúc bạn luôn gặp người tốt🤍",
+
+"A7 chúc bạn sống vui sống khỏe sống chất 😎",
+
+"A7 chúc bạn học hành hanh thông 📚",
+
+"A7 chúc bạn luôn yêu đời và yêu bản thân💖",
+
+"A7 chúc bạn đạt kết quả như mong đợi 🎯",
+
+"A7 chúc bạn mỗi ngày đều thật ý nghĩa🌻",
+
+"A7 chúc bạn đủ bản lĩnh vượt qua thử thách 💪",
+
+"A7 chúc bạn luôn giữ tinh thần A7😄",
+
+"A7 chúc bạn có nhiều kỷ niệm đẹp với bạn bè 🎒",
+
+"A7 chúc bạn luôn tràn đầy niềm tin✨",
+
+"A7 chúc bạn học tập hiệu quả không áp lực 🧠",
+
+"A7 chúc bạn luôn gặp điều tích cực🌈",
+
+"A7 chúc bạn mỗi ngày đều có niềm vui 🎉",
+
+"A7 chúc bạn luôn nỗ lực và không bỏ cuộc🔥",
+
+"A7 chúc bạn vững bước trên con đường phía trước 👣",
+
+"A7 chúc bạn luôn được tiếp thêm động lực💫",
+
+"A7 chúc bạn đạt được điều mình mong muốn 🌟",
+
+"A7 chúc bạn có một tuổi học trò đáng nhớ 🏫",
+
+"A7 chúc bạn học tập chăm chỉ và thông minh 📘",
+
+"A7 chúc bạn luôn tin rằng mình làm được💪",
+
+"A7 chúc bạn mọi điều đều thuận lợi 🍀",
+
+"A7 chúc bạn có một ngày thật tuyệt vời ☀️",
+
+"A7 chúc bạn luôn vui vẻ và yêu đời😄",
+
+"A7 chúc bạn đạt được thành công xứng đáng 🏆",
+
+"A7 chúc bạn luôn giữ đam mê học tập🔥",
+
+"A7 chúc bạn gặp nhiều điều tốt lành 🌸",
+
+"A7 chúc bạn mỗi ngày đều tiến bộ📈",
+
+"A7 chúc bạn tràn đầy năng lượng tích cực⚡",
+
+"A7 chúc bạn học tập bền bỉ và hiệu quả 💪",
+
+"A7 chúc bạn luôn tin vào tương lai 🌅",
+
+"A7 chúc bạn đạt kết quả cao trong kỳ thi 📝",
+
+"A7 chúc bạn luôn hạnh phúc và bình an 🤍",
+
+"A7 chúc bạn luôn mạnh mẽ và tự tin 💥",
+
+"A7 chúc bạn có nhiều trải nghiệm đáng nhớ 🎒",
+
+"A7 chúc bạn mỗi ngày đều có niềm vui nhỏ 🎈",
+
+"A7 chúc bạn không ngừng học hỏi🌱",
+
+"A7 chúc bạn luôn giữ tinh thần lạc quan 🌞",
+
+"A7 chúc bạn đạt mọi mục tiêu đề ra 🎯",
+
+"A7 chúc bạn học tốt chơi vui sống chất 😎",
+
+"A7 chúc bạn luôn có thêm động lực💫",
+
+"A7 chúc bạn có tương lai thật tươi sáng 🌟",
+
+"A7 chúc bạn luôn vững vàng trước thử thách 💪",
+
+"A7 chúc bạn sống trọn vẹn từng khoảnh khắc ⏳",
+
+"A7 chúc bạn học tập chăm chỉ và thành công 🏅",
+
+"A7 chúc bạn luôn tin vào chính mình✨",
+
+"A7 chúc bạn gặp nhiều niềm vui bất ngờ 🎁",
+
+"A7 chúc bạn mỗi ngày đều là ngày tốt lành 🌈",
+
+"A7 chúc bạn luôn nở nụ cười tươi 😊",
+
+"A7 chúc bạn tiến xa hơn mỗi ngày 🚀",
+
+"A7 chúc bạn đạt được những điều tốt đẹp 💖",
+
+"A7 chúc bạn có nhiều kỷ niệm đáng nhớ 💫"
+  ];
+
+  function randomWish() {
+    const index = Math.floor(Math.random() * wishes.length);
+    document.getElementById("wish").innerText = wishes[index];
+  }
+
+  // Random sẵn khi mở web
+  randomWish();
+</script>
+
+</body>
+</html>
